@@ -1,0 +1,93 @@
+/* DOMINO SLASH のサポートとプライバシーポリシーのページ。
+   色はゲームの基調の 3 色（紺黒 ink・生成り bone・朱 accent）に合わせる。
+   朱はゲームでは「強い敵」だけの色なので、ここでもリンクに乗せたときだけに使う。 */
+
+:root {
+  --ink: #17171f;
+  --ink-2: #24232d;
+  --rule: #3a3946;
+  --bone: #ede6d1;
+  --muted: #a8a190;
+  --accent: #ff543d;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  background: var(--ink);
+  color: var(--bone);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 44rem;
+  padding: 1rem 1.25rem 3rem;
+  font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+body:lang(ja) {
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+    "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+  line-height: 1.85;
+}
+
+a { color: var(--bone); text-underline-offset: 0.2em; }
+a:hover, a:focus-visible { color: var(--accent); }
+
+.bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.25rem 0 1rem;
+}
+
+.bar .name {
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+
+.bar nav a { color: var(--muted); }
+.bar nav a:hover, .bar nav a:focus-visible { color: var(--accent); }
+
+.hero {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 1.5rem;
+}
+
+h1 {
+  font-size: 1.6rem;
+  line-height: 1.3;
+  margin: 1rem 0 0.25rem;
+}
+
+h2 {
+  font-size: 1.05rem;
+  margin: 2.25rem 0 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 2px dashed var(--rule);
+}
+
+p { margin: 0 0 0.9rem; }
+
+.lead { font-size: 1.05rem; }
+
+.muted { color: var(--muted); }
+
+.faq { margin: 0; }
+.faq dt { font-weight: 700; margin-top: 1.1rem; }
+.faq dd { margin: 0.2rem 0 0; color: var(--bone); }
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 2px dashed var(--rule);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+footer a { color: var(--muted); }
